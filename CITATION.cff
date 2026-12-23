@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this data, please cite it as below."
+type: dataset
+title: "AI video generator prices: a 1-minute Short and a 10-minute video"
+abstract: "What a finished 1-minute Short and a 10-minute video cost on 47 AI video generators and on Wyrlo AI, each on its entry plan, in US dollars before tax, read on each tool's own pricing page in December 2026."
+authors:
+  - name: "Wyrlo AI"
+    website: "https://wyrlo.com"
+version: "2026-12-23"
+date-released: 2026-12-23
+license: CC-BY-4.0
+url: "https://wyrlo.com/compare/cheapest-ai-video-generator"
+repository: "https://github.com/wyrloai/ai-video-generator-prices"
+keywords:
+  - AI video generator
+  - pricing
+  - cost per video
+  - YouTube Shorts
+  - text to video
