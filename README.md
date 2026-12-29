@@ -1,6 +1,6 @@
 # AI video generator prices
 
-What a finished **1-minute Short** and a **10-minute video** cost on 47 AI video generators and on Wyrlo AI, each on its entry plan, in US dollars before tax, cheapest first. Read by Wyrlo AI's team on each tool's own pricing page in December 2026; updated 23 December 2026.
+What a finished **1-minute Short** and a **10-minute video** cost on 47 AI video generators and on Wyrlo AI, each on its entry plan, in US dollars before tax, cheapest first. Read by Wyrlo AI's team on each tool's own pricing page in December 2026; updated 29 December 2026.
 
 The same table, with what each tool is and the questions it answers, is on wyrlo.com: **[The cheapest AI video generator](https://wyrlo.com/compare/cheapest-ai-video-generator)**.
 
@@ -36,7 +36,7 @@ Tools whose pages don't state enough to price one video (prices only after sign-
 
 Licensed under [CC BY 4.0](LICENSE): free to copy, share and adapt, commercially too, with credit. Cite it as:
 
-> Wyrlo AI (2026). AI video generator prices: a 1-minute Short and a 10-minute video, updated 23 December 2026. https://wyrlo.com/compare/cheapest-ai-video-generator. CC BY 4.0.
+> Wyrlo AI (2026). AI video generator prices: a 1-minute Short and a 10-minute video, updated 29 December 2026. https://wyrlo.com/compare/cheapest-ai-video-generator. CC BY 4.0.
 
 GitHub's "Cite this repository" button gives the same from [`CITATION.cff`](CITATION.cff).
 

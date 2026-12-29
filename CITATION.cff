@@ -6,8 +6,8 @@ abstract: "What a finished 1-minute Short and a 10-minute video cost on 47 AI vi
 authors:
   - name: "Wyrlo AI"
     website: "https://wyrlo.com"
-version: "2026-12-23"
-date-released: 2026-12-23
+version: "2026-12-29"
+date-released: 2026-12-29
 license: CC-BY-4.0
 url: "https://wyrlo.com/compare/cheapest-ai-video-generator"
 repository: "https://github.com/wyrloai/ai-video-generator-prices"
